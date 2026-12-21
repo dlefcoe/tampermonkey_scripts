@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Black Strip Yellow Active Theme",
+  "version": "1.0",
+  "theme": {
+    "colors": {
+      "frame": [0, 0, 0],
+      "frame_inactive": [20, 20, 20],
+      "toolbar": [100, 100, 0],
+      "tab_text": [0, 0, 0],
+      "tab_background_text": [180, 180, 180],
+      "bookmark_text": [0, 0, 0],
+      "ntp_background": [18, 18, 18],
+      "ntp_text": [255, 255, 0]
+    }
+  }
+}
